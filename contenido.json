@@ -12,31 +12,27 @@
   "servicios": [
     {
       "titulo": "Mantenimiento preventivo",
-      "texto": "Limpieza y revisión periódica para evitar fallas y alargar la vida del equipo."
+      "texto": "Es un conjunto de actividades técnicas que se realizan periódicamente para conservar el buen funcionamiento del computador, prevenir posibles fallas y prolongar su vida útil. Incluye limpieza física de componentes, revisión de hardware, optimización del sistema operativo, eliminación de archivos temporales y actualización de software, garantizando un mejor rendimiento, estabilidad y seguridad del equipo."
     },
     {
       "titulo": "Mantenimiento correctivo",
-      "texto": "Diagnóstico y reparación cuando el equipo ya presenta un problema."
+      "texto": "Es el conjunto de procedimientos técnicos que se realizan para identificar, diagnosticar y solucionar fallas de hardware o software que afectan el funcionamiento del computador. Incluye reparación o reemplazo de componentes, reinstalación del sistema operativo, corrección de errores, instalación de controladores y recuperación del funcionamiento del equipo, con el propósito de restablecer su operatividad y garantizar su correcto desempeño."
     },
     {
       "titulo": "Actualización a SSD y RAM",
-      "texto": "Un SSD acelera el arranque y la carga de programas. Más memoria permite tener más cosas abiertas, sin comprar un equipo nuevo."
+      "texto": "La instalación de una unidad SSD permite acelerar el inicio del sistema operativo, reducir los tiempos de carga y mejorar la respuesta de los programas. Por su parte, ampliar la memoria RAM facilita ejecutar varias aplicaciones simultáneamente, mejorando el rendimiento y la productividad sin necesidad de adquirir un equipo nuevo"
     },
     {
       "titulo": "Sistema operativo y Office",
-      "texto": "Instalación y configuración de Windows, macOS y Microsoft Office, listos para trabajar."
+      "texto": "Instalación, configuración y puesta a punto de sistemas operativos Windows y macOS, así como de Microsoft Office, garantizando un entorno de trabajo funcional, actualizado y listo para utilizar, de acuerdo con las necesidades del usuario y las características del equipo."
     },
     {
       "titulo": "Ensamble de computadores",
-      "texto": "Armado y desarme de equipos, con componentes compatibles entre sí."
+      "texto": "Armado y desarme de equipos de cómputo mediante procedimientos técnicos adecuados, seleccionando e instalando componentes compatibles entre sí para garantizar un funcionamiento óptimo, seguro y eficiente. Incluye revisión de conexiones, montaje de piezas y verificación del correcto funcionamiento del equipo."
     },
     {
       "titulo": "Asesoría de compra",
-      "texto": "Te ayudamos a definir el presupuesto y a elegir procesador, memoria, disco y periféricos según el uso que le vas a dar."
-    },
-    {
-      "titulo": "¿Sabes que es un manteminiento preventivo?",
-      "texto": "Es un conjunto de actividades técnicas que se realizan periódicamente para conservar el buen funcionamiento del computador, prevenir posibles fallas y prolongar su vida útil. Incluye limpieza física de componentes, revisión de hardware, optimización del sistema operativo, eliminación de archivos temporales y actualización de software, garantizando un mejor rendimiento, estabilidad y seguridad del equipo."
+      "texto": "Te asesoramos en la elección de los componentes ideales para tu computador, teniendo en cuenta tu presupuesto y necesidades. Te ayudamos a seleccionar procesador, memoria RAM, almacenamiento y periféricos compatibles, buscando el mejor equilibrio entre rendimiento, calidad y precio."
     }
   ],
   "trabajos": [
