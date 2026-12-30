@@ -33,6 +33,10 @@
     {
       "titulo": "Asesoría de compra",
       "texto": "Te ayudamos a definir el presupuesto y a elegir procesador, memoria, disco y periféricos según el uso que le vas a dar."
+    },
+    {
+      "titulo": "¿Sabes que es un manteminiento preventivo?",
+      "texto": "Es un conjunto de actividades técnicas que se realizan periódicamente para conservar el buen funcionamiento del computador, prevenir posibles fallas y prolongar su vida útil. Incluye limpieza física de componentes, revisión de hardware, optimización del sistema operativo, eliminación de archivos temporales y actualización de software, garantizando un mejor rendimiento, estabilidad y seguridad del equipo."
     }
   ],
   "trabajos": [
