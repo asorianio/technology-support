@@ -1,16 +1,13 @@
 {
   "portada": {
     "titulo": "Reparamos y actualizamos tu computador",
-    "texto": "Mantenimiento, reparación, SSD, memoria RAM y sistema operativo, para personas y empresas.",
-    "aviso": ""
+    "texto": "Mantenimiento, reparación, SSD, memoria RAM y sistema operativo, para personas y empresas."
   },
   "contacto": {
     "whatsapp": "3023236777",
-    "ciudad": "",
-    "horario": "",
-    "domicilio": "",
-    "facebook": "https://www.facebook.com/profile.php?id=61558256896803",
-    "instagram": ""
+    "ciudad": "Soacha-Bogota Alrededores",
+    "domicilio": "Si",
+    "facebook": "https://www.facebook.com/profile.php?id=61558256896803"
   },
   "servicios": [
     {
