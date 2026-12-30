@@ -1,0 +1,66 @@
+media:
+  input: fotos
+  output: /fotos
+content:
+  - name: pagina
+    label: Mi página
+    type: file
+    path: contenido.json
+    format: json
+    fields:
+      - name: portada
+        label: Portada
+        type: object
+        fields:
+          - { name: titulo, label: Título, type: string, required: true }
+          - { name: texto, label: Texto, type: text }
+          - { name: aviso, label: Aviso o promoción (vacío = no se muestra), type: string }
+      - name: contacto
+        label: Contacto
+        type: object
+        fields:
+          - { name: whatsapp, label: WhatsApp, type: string, required: true }
+          - { name: ciudad, label: Ciudad, type: string }
+          - { name: horario, label: Horario, type: string }
+          - { name: domicilio, label: Servicio a domicilio, type: string }
+          - { name: facebook, label: Enlace de Facebook, type: string }
+          - { name: instagram, label: Enlace de Instagram, type: string }
+      - name: servicios
+        label: Servicios
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{index}. {titulo}" }
+        fields:
+          - { name: titulo, label: Nombre, type: string, required: true }
+          - { name: texto, label: Descripción, type: text }
+      - name: trabajos
+        label: Trabajos realizados
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{index}. {titulo}" }
+        fields:
+          - { name: foto, label: Foto, type: image, required: true }
+          - { name: titulo, label: Título, type: string, required: true }
+          - { name: texto, label: Explicación, type: text }
+          - { name: descripcion, label: Descripción de la foto para personas ciegas, type: string }
+      - name: fallas
+        label: Fallas de la portada
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{index}. {falla}" }
+        fields:
+          - { name: falla, label: Falla, type: string, required: true }
+          - { name: servicio, label: Servicio recomendado, type: string }
+          - { name: explicacion, label: Explicación, type: text }
+          - name: piezas
+            label: Piezas que se iluminan
+            type: select
+            options:
+              multiple: true
+              values:
+                - { value: fan, label: Ventilador }
+                - { value: cpu, label: Procesador }
+                - { value: ram, label: RAM }
+                - { value: ssd, label: SSD }
+                - { value: pow, label: Energía }
+                - { value: sys, label: Sistema }
