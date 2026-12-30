@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Technology Support</title>
+<meta name="claude:search" content="Sitio web de Technology Support, servicio técnico de computadores, con estilo tecnológico azul oscuro. La portada es una placa de circuito interactiva: el visitante elige la falla y se iluminan las piezas por revisar. Incluye servicios, fotos de trabajos y un formulario que prepara un mensaje de WhatsApp para pedir revisión.">
+<meta name="description" content="Mantenimiento, reparación y actualización de computadores para personas y empresas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#06162f;--pan:#0d2850;--pan2:#133666;--ink:#eef7ff;--soft:#adc6e2;--line:#2a558c;--cy:#62e2ff;--ye:#f3ea1b}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Chakra Petch','IBM Plex Sans',sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.6vw,44px)}h3{font-size:22px}p{margin:0;max-width:62ch}img{display:block;width:100%;object-fit:cover}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+button,.btn{font:700 16px 'IBM Plex Sans',system-ui,sans-serif;min-height:48px;border:0;padding:0 22px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:var(--cy);color:#06162f;border-radius:4px 14px 4px 14px}
+.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+[hidden]{display:none!important}:focus-visible{outline:3px solid var(--ye);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav b{display:flex;align-items:center;gap:11px;margin-right:auto;font:700 19px 'Chakra Petch',sans-serif}nav i{font:700 22px Georgia,serif;letter-spacing:-3px;background:#fff;color:#111;border-radius:4px 10px;padding:5px 11px 5px 8px}
+nav a{color:var(--ink);font-weight:600;text-decoration:none;padding:11px 0}nav a:hover{color:var(--cy)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"t b" "c b";grid-template-rows:auto 1fr;gap:26px clamp(24px,4vw,60px);max-width:1340px;margin:auto;padding:clamp(28px,4vw,56px) max(4vw,16px)}
+#aviso{max-width:none;background:var(--ye);color:#06162f;font-weight:600;text-align:center;padding:11px max(5vw,16px)}
+.t{grid-area:t}.t h1{font-size:clamp(34px,4.8vw,52px)}.t p{font-size:18px;color:var(--soft);margin-top:16px;max-width:44ch}
+.b{grid-area:b;align-self:center}.c{grid-area:c}
+.c h2{font-size:22px}.chips{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 22px}
+.chips button{background:var(--pan);color:var(--ink);min-height:46px;padding:0 15px;font-weight:600}.chips [aria-pressed=false]:hover{background:var(--pan2)}.chips [aria-pressed=true]{background:var(--ye);color:#06162f}
+.res{border-top:1px solid var(--line);padding-top:18px}.res h3{color:var(--ye);font-size:26px;margin-bottom:6px}.res p{min-height:4.7em}.res .btn{margin-top:14px}
+.b svg{display:block;width:100%;height:auto}
+.m{color:#7fa6d1;transition:color .25s}.m.on{color:var(--ye)}.m text{fill:#d3e5f8;font:600 23px 'Chakra Petch',sans-serif;text-anchor:middle}.m.on text{fill:var(--ye)}
+.m .w{stroke:currentColor;stroke-width:4;fill:none;stroke-linejoin:round}.m .f{fill:#0a2347;stroke:currentColor;stroke-width:4}.m .s{fill:currentColor}
+.m .go{stroke:none;fill:none}.m.on .go{stroke:#fff;stroke-width:4;stroke-dasharray:10 34;fill:none;animation:go 1s linear infinite}
+.fan{transform-box:fill-box;transform-origin:center}.on .fan{animation:sp 2.4s linear infinite}
+@keyframes go{to{stroke-dashoffset:-44}}@keyframes sp{to{transform:rotate(360deg)}}
+@media(max-width:620px){nav b{width:100%}.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "b" "c";grid-template-rows:none}}
+</style>
+<header><nav aria-label="Principal"><b><i>TS</i>Technology Support</b><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#contacto">Contacto</a></nav>
+<p id="aviso" hidden></p>
+<div class="hero"><div class="t"><h1 id="pt">Reparamos y actualizamos tu computador</h1><p id="px">Mantenimiento, reparación, SSD, memoria RAM y sistema operativo, para personas y empresas.</p></div>
+<div class="b"><svg viewBox="0 0 600 560" role="img" aria-label="Placa de un computador con ventilador, sistema, memoria RAM, energía y SSD conectados al procesador. Se iluminan las piezas relacionadas con la falla elegida.">
+<path d="M28 4H470L496 30H572Q596 30 596 54V532Q596 556 572 556H150L124 530H28Q4 530 4 506V28Q4 4 28 4Z" fill="#0d2f63"/>
+<g fill="none" stroke="#1d4a86" stroke-width="3"><path d="M24 260H70L100 290V370M40 290V350L20 370M215 24V60L200 75V110M385 24V80L420 115V180M580 270H540L500 310V390M560 330V380M230 536V470L250 450V400M270 536V480L290 460V400M330 400V440L350 460V536M310 400V536"/></g>
+<g fill="#06162f" stroke="#7fa6d1" stroke-width="4"><circle cx="30" cy="30" r="9"/><circle cx="570" cy="58" r="9"/><circle cx="30" cy="504" r="9"/><circle cx="570" cy="530" r="9"/></g>
+<g fill="#7fa6d1"><circle cx="24" cy="260" r="5"/><circle cx="20" cy="370" r="5"/><circle cx="560" cy="330" r="5"/><circle cx="230" cy="536" r="5"/><circle cx="350" cy="536" r="5"/></g>
+<g class="m" data-m="fan"><path class="w" d="M170 172L190 192V250H208M182 160L204 182V234H208"/><path class="go" d="M170 172L190 192V250H208"/><circle class="f" cx="115" cy="120" r="76"/><g class="fan"><circle cx="115" cy="120" r="64" fill="#0a2347"/><g class="s" id="bl"></g></g><circle cx="115" cy="120" r="19" fill="#0a2347"/><circle class="s" cx="115" cy="120" r="12"/><text x="115" y="226">Ventilador</text></g>
+<g class="m" data-m="sys"><path class="w" d="M290 170V198M310 170V198"/><path class="go" d="M290 170V198"/><rect class="f" x="232" y="36" width="136" height="98" rx="8"/><path class="w" d="M232 60H368"/><path class="w" d="M256 84L272 97L256 110M284 112H316"/><text x="300" y="161">Sistema</text></g>
+<g class="m" data-m="ram"><path class="w" d="M455 150H425V250H392M455 130H411V234H392"/><path class="go" d="M455 150H425V250H392"/><rect class="f" x="455" y="42" width="40" height="172" rx="5"/><rect class="f" x="510" y="42" width="40" height="172" rx="5"/><path class="s" d="M465 56h20v28h-20zM465 94h20v28h-20zM465 132h20v28h-20zM465 170h20v28h-20zM520 56h20v28h-20zM520 94h20v28h-20zM520 132h20v28h-20zM520 170h20v28h-20z"/><text x="503" y="243">RAM</text></g>
+<g class="m" data-m="pow"><path class="w" d="M115 400V330H208M135 400V346H208"/><path class="go" d="M115 400V330H208"/><rect class="f" x="42" y="400" width="146" height="80" rx="9"/><rect class="s" x="190" y="424" width="12" height="32" rx="3"/><path class="s" d="M121 410L92 446H113L107 472L138 434H117Z"/><text x="115" y="511">Energía</text></g>
+<g class="m" data-m="ssd"><path class="w" d="M470 410V330H392M450 410V346H392"/><path class="go" d="M470 410V330H392"/><rect class="f" x="372" y="406" width="186" height="74" rx="7"/><path class="s" d="M390 420h46v46h-46zM448 420h46v46h-46zM508 432h22v22h-22z"/><path class="w" d="M546 418V468" stroke-dasharray="6 5"/><text x="465" y="511">SSD</text></g>
+<g class="m" data-m="cpu"><path class="w" stroke-dasharray="7 9" d="M232 204H372M232 376H372M214 222V362M386 222V362" style="stroke-width:14"/><rect class="f" x="220" y="210" width="160" height="160" rx="10"/><rect x="240" y="230" width="120" height="120" rx="5" fill="#eef7ff"/><circle cx="252" cy="242" r="4" fill="#0d2f63"/><text x="296" y="313" style="font:700 66px Georgia,serif;fill:#0b1a2e;letter-spacing:-8px">TS</text></g>
+</svg></div>
+<div class="c"><h2>¿Qué le pasa a tu equipo?</h2><div class="chips" id="chips"></div><div class="res"><div aria-live="polite"><h3 id="rt"></h3><p id="rd"></p></div><a class="btn" href="#contacto">Pedir revisión</a></div></div></div></header>
+
+<style>
+.sv{background:#e9f6ff;color:#06162f}
+.serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 44px;margin:34px 12px 0}
+.serv div{position:relative;background:#0d2850;color:#eef7ff;border-radius:8px;padding:26px 26px 28px}
+.serv div::before,.serv div::after{content:"";position:absolute;top:18px;bottom:18px;width:12px;background:repeating-linear-gradient(#5b7fa8 0 9px,transparent 9px 20px)}.serv div::before{right:100%}.serv div::after{left:100%}
+.serv p{margin-top:9px;color:#c4d9ef}
+</style>
+<main><section class="band sv" id="servicios"><div class="in"><h2>Servicios</h2><div class="serv" id="sv">
+<div><h3>Mantenimiento preventivo</h3><p>Limpieza y revisión periódica para evitar fallas y alargar la vida del equipo.</p></div>
+<div><h3>Mantenimiento correctivo</h3><p>Diagnóstico y reparación cuando el equipo ya presenta un problema.</p></div>
+<div><h3>Actualización a SSD y RAM</h3><p>Un SSD acelera el arranque y la carga de programas. Más memoria permite tener más cosas abiertas, sin comprar un equipo nuevo.</p></div>
+<div><h3>Sistema operativo y Office</h3><p>Instalación y configuración de Windows, macOS y Microsoft Office, listos para trabajar.</p></div>
+<div><h3>Ensamble de computadores</h3><p>Armado y desarme de equipos, con componentes compatibles entre sí.</p></div>
+<div><h3>Asesoría de compra</h3><p>Te ayudamos a definir el presupuesto y a elegir procesador, memoria, disco y periféricos según el uso que le vas a dar.</p></div>
+</div></div></section>
+
+<style>
+.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 22px;margin-top:30px}
+figure{margin:0}figure img{height:clamp(230px,33vw,400px);border-radius:4px 28px 4px 28px}
+figcaption{margin-top:12px;color:var(--soft)}figcaption b{display:block;font:700 20px 'Chakra Petch',sans-serif;color:var(--ink)}
+@media(max-width:620px){.pics{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="trabajos"><div class="in"><h2>Trabajos realizados</h2><div class="pics" id="tr">
+<figure><img loading="lazy" src="fotos/ssd.jpg" alt="Dos portátiles HP con Windows 11 junto a sus discos SSD Crucial de 1 TB y memorias RAM"><figcaption><b>SSD de 1 TB y más memoria RAM</b>Dos portátiles HP actualizados y con Windows 11.</figcaption></figure>
+<figure><img loading="lazy" src="fotos/ventilador.jpg" alt="Ventilador de un portátil abierto, con polvo acumulado en las aspas"><figcaption><b>Limpieza de ventilador</b>El polvo en las aspas frena el aire y calienta el equipo.</figcaption></figure>
+<figure><img loading="lazy" src="fotos/pasta.jpg" alt="Procesador y disipador de un portátil con pasta térmica reseca"><figcaption><b>Cambio de pasta térmica</b>La pasta reseca deja de enfriar bien el procesador.</figcaption></figure>
+<figure><img loading="lazy" src="fotos/mac.jpg" alt="MacBook Pro de 2012 encendido con macOS Catalina"><figcaption><b>MacBook Pro de 2012 con macOS Catalina</b>Equipo encendido y funcionando con su sistema instalado.</figcaption></figure>
+</div></div></section>
+
+<style>
+.ask{background:var(--pan)}.ask .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px clamp(28px,6vw,80px)}
+form{display:grid;gap:16px}label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{font:16px 'IBM Plex Sans',system-ui,sans-serif;width:100%;min-height:48px;border:2px solid #4a78b0;border-radius:4px;background:var(--bg);color:var(--ink);padding:10px 14px}textarea{min-height:104px;resize:vertical}
+#msg{background:#e9f6ff;color:#06162f;border-radius:4px 22px 22px 22px;padding:20px 22px;margin:20px 0 18px;font-size:17px;overflow-wrap:anywhere;white-space:pre-line}
+.ask .alt{box-shadow:inset 0 0 0 2px #6d9bd2}#how{margin-top:18px;color:#c4d9ef}
+#don{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:20px 0 0}#don dt{color:#c4d9ef}#don dd{margin:0;font-weight:600}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}footer.band{padding-block:32px}footer a{color:var(--cy)}
+</style>
+<section class="band ask" id="contacto"><div class="in"><form id="form"><h2>Pide una revisión</h2>
+<label>Tu nombre<input id="nom" autocomplete="name" maxlength="60"></label>
+<label>Equipo<select id="eq"><option>portátil</option><option>computador de escritorio</option><option>Mac</option><option>varios equipos de empresa</option></select></label>
+<label>Marca, modelo o detalles<textarea id="det" maxlength="400"></textarea></label></form>
+<div><h3>Tu mensaje</h3><p id="msg"></p><div class="acts"><a class="btn" id="wa" href="https://wa.me/573023236777">Enviar por WhatsApp</a><button class="alt" id="copy">Copiar mensaje</button><a class="btn alt" data-l="facebook" href="https://www.facebook.com/profile.php?id=61558256896803">Abrir Facebook</a><a class="btn alt" data-l="instagram" hidden>Abrir Instagram</a><span id="ok" role="status"></span></div><p id="how">Se abre WhatsApp con el mensaje escrito. Si no se abre, escríbenos al <span class="tel">302 323 6777</span>.</p><dl id="don" hidden></dl></div></div></section></main>
+<footer class="band"><div class="in"><b>Technology Support</b><span>Soporte técnico para personas y empresas</span><a id="fw" href="https://wa.me/573023236777">WhatsApp <span class="tel">302 323 6777</span></a><a data-l="facebook" href="https://www.facebook.com/profile.php?id=61558256896803">Facebook</a></div></footer>
+
+<script>
+{
+// Los textos se editan en contenido.json (o desde el panel). Lo de aquí es el respaldo si ese archivo no carga.
+let WHATSAPP='573023236777';
+const $=i=>document.getElementById(i);
+// falla, servicio, explicación, piezas que se iluminan
+let F=[
+['Está muy lento','Actualización a SSD y RAM','Si todavía usa disco mecánico, pasar a SSD suele ser el cambio que más se nota. Primero revisamos qué lo está frenando.','ssd ram'],
+['Se calienta o hace ruido','Mantenimiento preventivo','Suele ser polvo en el ventilador o pasta térmica reseca. Se limpia por dentro y se cambia la pasta.','fan cpu'],
+['No enciende','Mantenimiento correctivo','Puede ser el cargador, la batería, la memoria o la tarjeta. Hay que revisarlo para saberlo.','pow ram'],
+['Da errores o se reinicia','Mantenimiento correctivo','Revisamos disco, memoria y sistema para encontrar la causa. Si puedes, guarda antes una copia de tus archivos.','ssd ram sys'],
+['Necesito Windows u Office','Sistema operativo y Office','Instalamos y configuramos el sistema y los programas. Antes revisamos qué versión admite tu equipo.','sys'],
+['Quiero comprar o armar uno','Asesoría y ensamble','Cuéntanos para qué lo vas a usar y cuánto quieres gastar, y te recomendamos los componentes.','fan cpu pow ram ssd sys']];
+let S={f:0,nom:'',eq:0,det:''};
+$('bl').innerHTML=Array.from({length:9},(_,i)=>`<path transform="rotate(${i*40} 115 120)" d="M112 98C108 82 114 68 126 60C132 70 128 86 121 100Z"/>`).join('');
+function draw(){
+ $('chips').innerHTML=F.map((x,i)=>`<button data-i="${i}" aria-pressed="${i===S.f}">${x[0]}</button>`).join('');
+ const on=F[S.f][3].split(' ');document.querySelectorAll('.m').forEach(g=>g.classList.toggle('on',on.includes(g.dataset.m)));
+ $('rt').textContent=F[S.f][1];$('rd').textContent=F[S.f][2];msg()}
+function msg(){const n=S.nom.trim(),d=S.det.trim();
+ const t=`Hola, Technology Support.${n?' Soy '+n+'.':''} Quiero una revisión.\nEquipo: ${$('eq').options[S.eq].text}\nMotivo: ${F[S.f][0].toLowerCase().replace('windows','Windows').replace('office','Office')}${d?'\nDetalles: '+d:''}`;
+ $('msg').textContent=t;$('ok').textContent='';$('wa').href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t)}
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b){S.f=+b.dataset.i;draw();$('chips').children[S.f].focus()}};
+$('nom').oninput=e=>{S.nom=e.target.value;msg()};$('det').oninput=e=>{S.det=e.target.value;msg()};$('eq').onchange=e=>{S.eq=e.target.selectedIndex;msg()};
+$('form').onsubmit=e=>e.preventDefault();
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('ok').textContent='Copiado'}catch{$('ok').textContent='Selecciona el texto y cópialo'}};
+const el=(t,x,...k)=>{const e=document.createElement(t);if(x)e.textContent=x;e.append(...k);return e};
+function apply(d){
+ const p=d.portada||{},c=d.contacto||{};
+ if(p.titulo)$('pt').textContent=p.titulo;if(p.texto)$('px').textContent=p.texto;
+ $('aviso').textContent=p.aviso||'';$('aviso').hidden=!p.aviso;
+ const n=String(c.whatsapp||'').replace(/\D/g,'');
+ if(n.length>=10){WHATSAPP=n.length===10?'57'+n:n;const l=WHATSAPP.startsWith('57')?WHATSAPP.slice(2):'+'+WHATSAPP;
+  document.querySelectorAll('.tel').forEach(e=>e.textContent=l.replace(/^(\d{3})(\d{3})(\d{4})$/,'$1 $2 $3'));$('fw').href='https://wa.me/'+WHATSAPP}
+ for(const k of['facebook','instagram']){const u=/^https:\/\//.test(c[k]||'')?c[k]:'';document.querySelectorAll(`[data-l=${k}]`).forEach(a=>{a.hidden=!u;if(u)a.href=u})}
+ const w=[['Ciudad',c.ciudad],['Horario',c.horario],['Domicilio',c.domicilio]].filter(x=>x[1]);
+ $('don').replaceChildren(...w.flatMap(([a,b])=>[el('dt',a),el('dd',b)]));$('don').hidden=!w.length;
+ if(d.servicios?.length)$('sv').replaceChildren(...d.servicios.map(x=>el('div','',el('h3',x.titulo),el('p',x.texto))));
+ if(d.trabajos?.length)$('tr').replaceChildren(...d.trabajos.filter(x=>x.foto).map(x=>{const i=new Image;i.loading='lazy';i.src=x.foto.replace(/^\/+/,'');i.alt=x.descripcion||x.titulo||'';return el('figure','',i,el('figcaption','',el('b',x.titulo),x.texto||''))}));
+ if(d.fallas?.length)F=d.fallas.map(x=>[x.falla||'',x.servicio||'',x.explicacion||'',[].concat(x.piezas||[]).join(' ')]);
+}
+const start=d=>{if(d&&'f' in d)S={...S,...d};S.f=Math.min(S.f,F.length-1);$('nom').value=S.nom;$('det').value=S.det;$('eq').selectedIndex=S.eq;draw()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);draw();
+fetch('contenido.json',{cache:'no-cache'}).then(x=>x.ok?x.json():null).then(d=>{if(d)apply(d)}).catch(()=>{}).then(()=>hot?.ready?hot.ready(start):start({...S,...hot?.data}));
+}
+</script></body></html>

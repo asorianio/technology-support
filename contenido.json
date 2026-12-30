@@ -1,0 +1,127 @@
+{
+  "portada": {
+    "titulo": "Reparamos y actualizamos tu computador",
+    "texto": "Mantenimiento, reparación, SSD, memoria RAM y sistema operativo, para personas y empresas.",
+    "aviso": ""
+  },
+  "contacto": {
+    "whatsapp": "3023236777",
+    "ciudad": "",
+    "horario": "",
+    "domicilio": "",
+    "facebook": "https://www.facebook.com/profile.php?id=61558256896803",
+    "instagram": ""
+  },
+  "servicios": [
+    {
+      "titulo": "Mantenimiento preventivo",
+      "texto": "Limpieza y revisión periódica para evitar fallas y alargar la vida del equipo."
+    },
+    {
+      "titulo": "Mantenimiento correctivo",
+      "texto": "Diagnóstico y reparación cuando el equipo ya presenta un problema."
+    },
+    {
+      "titulo": "Actualización a SSD y RAM",
+      "texto": "Un SSD acelera el arranque y la carga de programas. Más memoria permite tener más cosas abiertas, sin comprar un equipo nuevo."
+    },
+    {
+      "titulo": "Sistema operativo y Office",
+      "texto": "Instalación y configuración de Windows, macOS y Microsoft Office, listos para trabajar."
+    },
+    {
+      "titulo": "Ensamble de computadores",
+      "texto": "Armado y desarme de equipos, con componentes compatibles entre sí."
+    },
+    {
+      "titulo": "Asesoría de compra",
+      "texto": "Te ayudamos a definir el presupuesto y a elegir procesador, memoria, disco y periféricos según el uso que le vas a dar."
+    }
+  ],
+  "trabajos": [
+    {
+      "foto": "/fotos/ssd.jpg",
+      "titulo": "SSD de 1 TB y más memoria RAM",
+      "texto": "Dos portátiles HP actualizados y con Windows 11.",
+      "descripcion": "Dos portátiles HP con Windows 11 junto a sus discos SSD Crucial de 1 TB y memorias RAM"
+    },
+    {
+      "foto": "/fotos/ventilador.jpg",
+      "titulo": "Limpieza de ventilador",
+      "texto": "El polvo en las aspas frena el aire y calienta el equipo.",
+      "descripcion": "Ventilador de un portátil abierto, con polvo acumulado en las aspas"
+    },
+    {
+      "foto": "/fotos/pasta.jpg",
+      "titulo": "Cambio de pasta térmica",
+      "texto": "La pasta reseca deja de enfriar bien el procesador.",
+      "descripcion": "Procesador y disipador de un portátil con pasta térmica reseca"
+    },
+    {
+      "foto": "/fotos/mac.jpg",
+      "titulo": "MacBook Pro de 2012 con macOS Catalina",
+      "texto": "Equipo encendido y funcionando con su sistema instalado.",
+      "descripcion": "MacBook Pro de 2012 encendido con macOS Catalina"
+    }
+  ],
+  "fallas": [
+    {
+      "falla": "Está muy lento",
+      "servicio": "Actualización a SSD y RAM",
+      "explicacion": "Si todavía usa disco mecánico, pasar a SSD suele ser el cambio que más se nota. Primero revisamos qué lo está frenando.",
+      "piezas": [
+        "ssd",
+        "ram"
+      ]
+    },
+    {
+      "falla": "Se calienta o hace ruido",
+      "servicio": "Mantenimiento preventivo",
+      "explicacion": "Suele ser polvo en el ventilador o pasta térmica reseca. Se limpia por dentro y se cambia la pasta.",
+      "piezas": [
+        "fan",
+        "cpu"
+      ]
+    },
+    {
+      "falla": "No enciende",
+      "servicio": "Mantenimiento correctivo",
+      "explicacion": "Puede ser el cargador, la batería, la memoria o la tarjeta. Hay que revisarlo para saberlo.",
+      "piezas": [
+        "pow",
+        "ram"
+      ]
+    },
+    {
+      "falla": "Da errores o se reinicia",
+      "servicio": "Mantenimiento correctivo",
+      "explicacion": "Revisamos disco, memoria y sistema para encontrar la causa. Si puedes, guarda antes una copia de tus archivos.",
+      "piezas": [
+        "ssd",
+        "ram",
+        "sys"
+      ]
+    },
+    {
+      "falla": "Necesito Windows u Office",
+      "servicio": "Sistema operativo y Office",
+      "explicacion": "Instalamos y configuramos el sistema y los programas. Antes revisamos qué versión admite tu equipo.",
+      "piezas": [
+        "sys"
+      ]
+    },
+    {
+      "falla": "Quiero comprar o armar uno",
+      "servicio": "Asesoría y ensamble",
+      "explicacion": "Cuéntanos para qué lo vas a usar y cuánto quieres gastar, y te recomendamos los componentes.",
+      "piezas": [
+        "fan",
+        "cpu",
+        "pow",
+        "ram",
+        "ssd",
+        "sys"
+      ]
+    }
+  ]
+}
