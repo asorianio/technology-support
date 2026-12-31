@@ -1,7 +1,7 @@
 {
   "portada": {
     "titulo": "Reparamos y actualizamos tu computador",
-    "texto": "Mantenimiento, reparación, SSD, memoria RAM y sistema operativo, para personas y empresas."
+    "texto": "Mantenimiento, reparación, SSD, memoria RAM y sistema operativo."
   },
   "contacto": {
     "whatsapp": "3023236777",
@@ -150,15 +150,13 @@
       "tipo": "Alerta",
       "titulo": "Cuidado con las llamadas de falso soporte técnico",
       "fecha": "2026-12-29",
-      "texto": "Si alguien te llama sin que lo hayas pedido y dice que tu computador tiene un virus, cuelga. No instales programas de acceso remoto ni compartas claves o códigos.",
-      "enlace": ""
+      "texto": "Si alguien te llama sin que lo hayas pedido y dice que tu computador tiene un virus, cuelga. No instales programas de acceso remoto ni compartas claves o códigos."
     },
     {
       "tipo": "Consejo",
       "titulo": "Guarda una copia antes de cualquier reparación",
       "fecha": "2026-12-28",
-      "texto": "Copia tus fotos y documentos en un disco externo o en la nube. Así no los pierdes si el disco falla o hay que reinstalar el sistema.",
-      "enlace": ""
+      "texto": "Copia tus fotos y documentos en un disco externo o en la nube. Así no los pierdes si el disco falla o hay que reinstalar el sistema."
     }
   ]
 }
