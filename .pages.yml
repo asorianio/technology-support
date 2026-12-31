@@ -64,3 +64,28 @@ content:
                 - { value: ssd, label: SSD }
                 - { value: pow, label: Energía }
                 - { value: sys, label: Sistema }
+      - name: videos
+        label: Videos de YouTube
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{index}. {titulo}" }
+        fields:
+          - { name: titulo, label: Título, type: string, required: true }
+          - { name: enlace, label: Enlace de YouTube, type: string, required: true }
+          - { name: texto, label: Descripción corta, type: text }
+      - name: noticias
+        label: Noticias y alertas
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{index}. {tipo}: {titulo}" }
+        fields:
+          - name: tipo
+            label: Tipo
+            type: select
+            required: true
+            options:
+              values: [Alerta, Noticia, Consejo]
+          - { name: titulo, label: Título, type: string, required: true }
+          - { name: fecha, label: Fecha, type: date, required: true }
+          - { name: texto, label: Texto, type: text }
+          - { name: enlace, label: Enlace para leer más, type: string }

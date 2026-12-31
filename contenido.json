@@ -120,5 +120,45 @@
         "sys"
       ]
     }
+  ],
+  "videos": [
+    {
+      "titulo": "Cambiar la pasta térmica de un portátil",
+      "enlace": "https://www.youtube.com/watch?v=DmR_Vypn4-o",
+      "texto": "Cada modelo se desarma distinto. Si no tienes experiencia, tráelo y lo hacemos por ti."
+    },
+    {
+      "titulo": "Desarmar y limpiar una laptop",
+      "enlace": "https://www.youtube.com/watch?v=0FVjnwTkHKc",
+      "texto": "Para equipos que se calientan o van más lento de lo normal."
+    },
+    {
+      "titulo": "Limpieza interna de una MacBook Air",
+      "enlace": "https://www.youtube.com/watch?v=gZdWnNf6jkI",
+      "texto": "Limpieza del ventilador y cambio de pasta en el modelo A1466."
+    }
+  ],
+  "noticias": [
+    {
+      "tipo": "Alerta",
+      "titulo": "Windows 10 ya no tiene soporte general",
+      "fecha": "2026-12-30",
+      "texto": "El soporte terminó el 14 de octubre de 2025. Los equipos personales inscritos en el programa ESU de Microsoft reciben actualizaciones de seguridad hasta el 12 de octubre de 2027. Escríbenos y revisamos si tu equipo admite Windows 11.",
+      "enlace": "https://www.microsoft.com/es-ES/windows/extended-security-updates"
+    },
+    {
+      "tipo": "Alerta",
+      "titulo": "Cuidado con las llamadas de falso soporte técnico",
+      "fecha": "2026-12-29",
+      "texto": "Si alguien te llama sin que lo hayas pedido y dice que tu computador tiene un virus, cuelga. No instales programas de acceso remoto ni compartas claves o códigos.",
+      "enlace": ""
+    },
+    {
+      "tipo": "Consejo",
+      "titulo": "Guarda una copia antes de cualquier reparación",
+      "fecha": "2026-12-28",
+      "texto": "Copia tus fotos y documentos en un disco externo o en la nube. Así no los pierdes si el disco falla o hay que reinstalar el sistema.",
+      "enlace": ""
+    }
   ]
 }
