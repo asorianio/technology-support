@@ -6,6 +6,7 @@
   "contacto": {
     "whatsapp": "3023236777",
     "ciudad": "Soacha, Bogotá y alrededores",
+    "horario": "7Am-5 Pm",
     "domicilio": "Sí",
     "facebook": "https://www.facebook.com/profile.php?id=61558256896803"
   },
@@ -20,7 +21,7 @@
     },
     {
       "titulo": "Actualización a SSD y RAM",
-      "texto": "La instalación de una unidad SSD permite acelerar el inicio del sistema operativo, reducir los tiempos de carga y mejorar la respuesta de los programas. Por su parte, ampliar la memoria RAM facilita ejecutar varias aplicaciones simultáneamente, mejorando el rendimiento y la productividad sin necesidad de adquirir un equipo nuevo"
+      "texto": "La instalación de una unidad SSD permite acelerar el inicio del sistema operativo, reducir los tiempos de carga y mejorar la respuesta de los programas. Por su parte, ampliar la memoria RAM facilita ejecutar varias aplicaciones simultáneamente, mejorando el rendimiento y la productividad sin necesidad de adquirir un equipo nuevo."
     },
     {
       "titulo": "Sistema operativo y Office",
@@ -64,7 +65,7 @@
   "fallas": [
     {
       "falla": "Presenta lentitud",
-      "servicio": "Actualización a SSD y aumento de  RAM",
+      "servicio": "Actualización a SSD y aumento de RAM",
       "explicacion": "Si tu computador todavía utiliza un disco duro mecánico (HDD), cambiarlo por una unidad SSD puede mejorar notablemente su velocidad de inicio, respuesta y carga de programas. Primero realizamos un diagnóstico para identificar qué está afectando su rendimiento y recomendar la mejor solución según las características del equipo.",
       "piezas": [
         "ssd",
@@ -72,9 +73,9 @@
       ]
     },
     {
-      "falla": "Presenta sobrecalentamiento o ruidos",
+      "falla": "Presenta sobrecalentamiento- ruidos",
       "servicio": "Mantenimiento preventivo",
-      "explicacion": "El exceso de temperatura suele estar relacionado con la acumulación de polvo en los ventiladores y disipadores, o con el deterioro de la pasta térmica. Realizamos limpieza interna del equipo y reemplazo de pasta térmica para mejorar la refrigeración y prevenir daños en los componentes..",
+      "explicacion": "El exceso de temperatura suele estar relacionado con la acumulación de polvo en los ventiladores y disipadores, o con el deterioro de la pasta térmica. Realizamos limpieza interna del equipo y reemplazo de pasta térmica para mejorar la refrigeración y prevenir daños en los componentes.",
       "piezas": [
         "fan",
         "cpu"
