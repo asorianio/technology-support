@@ -39,60 +39,60 @@
     {
       "foto": "/fotos/ssd.jpg",
       "titulo": "SSD de 1 TB y más memoria RAM",
-      "texto": "Dos portátiles HP actualizados y con Windows 11.",
+      "texto": "Portátiles con hardware actualizado y con Windows 11.",
       "descripcion": "Dos portátiles HP con Windows 11 junto a sus discos SSD Crucial de 1 TB y memorias RAM"
     },
     {
       "foto": "/fotos/ventilador.jpg",
       "titulo": "Limpieza de ventilador",
-      "texto": "El polvo en las aspas frena el aire y calienta el equipo.",
+      "texto": "La acumulación de polvo en ventiladores, disipadores y conductos de ventilación dificulta la circulación del aire, aumenta la temperatura de los componentes y puede afectar el rendimiento del computador. Una limpieza adecuada ayuda a mantener una refrigeración eficiente y prevenir sobrecalentamientos.",
       "descripcion": "Ventilador de un portátil abierto, con polvo acumulado en las aspas"
     },
     {
       "foto": "/fotos/pasta.jpg",
       "titulo": "Cambio de pasta térmica",
-      "texto": "La pasta reseca deja de enfriar bien el procesador.",
+      "texto": "Con el paso del tiempo, la pasta térmica puede perder sus propiedades y reducir la transferencia de calor entre el procesador y el disipador. Su reemplazo ayuda a mejorar la disipación térmica, controlar la temperatura y prevenir problemas de sobrecalentamiento.",
       "descripcion": "Procesador y disipador de un portátil con pasta térmica reseca"
     },
     {
       "foto": "/fotos/mac.jpg",
-      "titulo": "MacBook Pro de 2012 con macOS Catalina",
-      "texto": "Equipo encendido y funcionando con su sistema instalado.",
+      "titulo": "Actualizacion a versiones de sistema operativo para mac no soportados ",
+      "texto": "Evaluación y actualización de versiones de macOS en computadores Mac que ya no reciben soporte oficial de Apple, mediante alternativas técnicas que permiten extender su funcionalidad y aprovechar mejor el equipo, teniendo en cuenta sus características de hardware y las posibles limitaciones de compatibilidad.",
       "descripcion": "MacBook Pro de 2012 encendido con macOS Catalina"
     }
   ],
   "fallas": [
     {
-      "falla": "Está muy lento",
-      "servicio": "Actualización a SSD y RAM",
-      "explicacion": "Si todavía usa disco mecánico, pasar a SSD suele ser el cambio que más se nota. Primero revisamos qué lo está frenando.",
+      "falla": "Presenta lentitud",
+      "servicio": "Actualización a SSD y aumento de  RAM",
+      "explicacion": "Si tu computador todavía utiliza un disco duro mecánico (HDD), cambiarlo por una unidad SSD puede mejorar notablemente su velocidad de inicio, respuesta y carga de programas. Primero realizamos un diagnóstico para identificar qué está afectando su rendimiento y recomendar la mejor solución según las características del equipo.",
       "piezas": [
         "ssd",
         "ram"
       ]
     },
     {
-      "falla": "Se calienta o hace ruido",
+      "falla": "Presenta sobrecalentamiento- ruidos",
       "servicio": "Mantenimiento preventivo",
-      "explicacion": "Suele ser polvo en el ventilador o pasta térmica reseca. Se limpia por dentro y se cambia la pasta.",
+      "explicacion": "El exceso de temperatura suele estar relacionado con la acumulación de polvo en los ventiladores y disipadores, o con el deterioro de la pasta térmica. Realizamos limpieza interna del equipo y reemplazo de pasta térmica para mejorar la refrigeración y prevenir daños en los componentes..",
       "piezas": [
         "fan",
         "cpu"
       ]
     },
     {
-      "falla": "No enciende",
+      "falla": "Equipo no enciende",
       "servicio": "Mantenimiento correctivo",
-      "explicacion": "Puede ser el cargador, la batería, la memoria o la tarjeta. Hay que revisarlo para saberlo.",
+      "explicacion": "Un computador que no enciende puede presentar problemas en el cargador, la batería, la memoria RAM o la tarjeta madre. Realizamos una revisión técnica para identificar el origen de la falla y determinar la solución más adecuada, evitando reemplazos innecesarios de componentes.",
       "piezas": [
         "pow",
         "ram"
       ]
     },
     {
-      "falla": "Da errores o se reinicia",
+      "falla": "Presenta errores o se reinicia",
       "servicio": "Mantenimiento correctivo",
-      "explicacion": "Revisamos disco, memoria y sistema para encontrar la causa. Si puedes, guarda antes una copia de tus archivos.",
+      "explicacion": "Realizamos una revisión del disco de almacenamiento, memoria RAM y sistema operativo para identificar el origen de los errores, bloqueos o problemas de rendimiento. Recomendamos realizar una copia de seguridad de los archivos importantes antes de iniciar cualquier procedimiento técnico, para proteger tu información.",
       "piezas": [
         "ssd",
         "ram",
@@ -100,17 +100,17 @@
       ]
     },
     {
-      "falla": "Necesito Windows u Office",
+      "falla": "Necesitas Windows u Office",
       "servicio": "Sistema operativo y Office",
-      "explicacion": "Instalamos y configuramos el sistema y los programas. Antes revisamos qué versión admite tu equipo.",
+      "explicacion": "Realizamos la instalación y configuración del sistema operativo y los programas necesarios para dejar tu computador listo para trabajar. Previamente, verificamos la compatibilidad del hardware para determinar qué versiones puede soportar el equipo y garantizar un funcionamiento adecuado.",
       "piezas": [
         "sys"
       ]
     },
     {
-      "falla": "Quiero comprar o armar uno",
+      "falla": "Quiero comprar o armar un computador",
       "servicio": "Asesoría y ensamble",
-      "explicacion": "Cuéntanos para qué lo vas a usar y cuánto quieres gastar, y te recomendamos los componentes.",
+      "explicacion": "Cuéntanos qué uso le darás a tu computador y cuál es tu presupuesto. Te asesoramos en la selección de los componentes más adecuados para tus necesidades, buscando el mejor equilibrio entre rendimiento, compatibilidad y precio.",
       "piezas": [
         "fan",
         "cpu",
