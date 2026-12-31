@@ -5,8 +5,8 @@
   },
   "contacto": {
     "whatsapp": "3023236777",
-    "ciudad": "Soacha-Bogota Alrededores",
-    "domicilio": "Si",
+    "ciudad": "Soacha, Bogotá y alrededores",
+    "domicilio": "Sí",
     "facebook": "https://www.facebook.com/profile.php?id=61558256896803"
   },
   "servicios": [
@@ -56,7 +56,7 @@
     },
     {
       "foto": "/fotos/mac.jpg",
-      "titulo": "Actualizacion a versiones de sistema operativo para mac no soportados ",
+      "titulo": "Actualización a versiones de sistema operativo para mac no soportados",
       "texto": "Evaluación y actualización de versiones de macOS en computadores Mac que ya no reciben soporte oficial de Apple, mediante alternativas técnicas que permiten extender su funcionalidad y aprovechar mejor el equipo, teniendo en cuenta sus características de hardware y las posibles limitaciones de compatibilidad.",
       "descripcion": "MacBook Pro de 2012 encendido con macOS Catalina"
     }
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "falla": "Presenta sobrecalentamiento- ruidos",
+      "falla": "Presenta sobrecalentamiento o ruidos",
       "servicio": "Mantenimiento preventivo",
       "explicacion": "El exceso de temperatura suele estar relacionado con la acumulación de polvo en los ventiladores y disipadores, o con el deterioro de la pasta térmica. Realizamos limpieza interna del equipo y reemplazo de pasta térmica para mejorar la refrigeración y prevenir daños en los componentes..",
       "piezas": [
