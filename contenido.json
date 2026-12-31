@@ -39,26 +39,26 @@
   ],
   "trabajos": [
     {
-      "foto": "/fotos/ssd.jpg",
+      "foto": "/fotos/Portátiles HP y SSD Crucial en escritorio.png",
       "titulo": "SSD de 1 TB y más memoria RAM",
       "texto": "Portátiles con hardware actualizado y con Windows 11.",
       "descripcion": "Dos portátiles HP con Windows 11 junto a sus discos SSD Crucial de 1 TB y memorias RAM"
     },
     {
-      "foto": "/fotos/ventilador.jpg",
+      "foto": "/fotos/Despues de la limpieza.jpeg",
       "titulo": "Limpieza de ventilador",
       "texto": "La acumulación de polvo en ventiladores, disipadores y conductos de ventilación dificulta la circulación del aire, aumenta la temperatura de los componentes y puede afectar el rendimiento del computador. Una limpieza adecuada ayuda a mantener una refrigeración eficiente y prevenir sobrecalentamientos.",
       "descripcion": "Ventilador de un portátil abierto, con polvo acumulado en las aspas"
     },
     {
-      "foto": "/fotos/pasta.jpg",
+      "foto": "/fotos/Cambio de pasta termica.png",
       "titulo": "Cambio de pasta térmica",
       "texto": "Con el paso del tiempo, la pasta térmica puede perder sus propiedades y reducir la transferencia de calor entre el procesador y el disipador. Su reemplazo ayuda a mejorar la disipación térmica, controlar la temperatura y prevenir problemas de sobrecalentamiento.",
       "descripcion": "Procesador y disipador de un portátil con pasta térmica reseca"
     },
     {
-      "foto": "/fotos/mac.jpg",
-      "titulo": "Actualización a versiones de sistema operativo para mac no soportados",
+      "foto": "/fotos/MacBook Pro con macOS Catalina.png",
+      "titulo": "Actualizacion a versiones de sistema operativo para mac no soportados ",
       "texto": "Evaluación y actualización de versiones de macOS en computadores Mac que ya no reciben soporte oficial de Apple, mediante alternativas técnicas que permiten extender su funcionalidad y aprovechar mejor el equipo, teniendo en cuenta sus características de hardware y las posibles limitaciones de compatibilidad.",
       "descripcion": "MacBook Pro de 2012 encendido con macOS Catalina"
     }
